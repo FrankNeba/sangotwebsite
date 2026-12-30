@@ -26,7 +26,6 @@ nav{display:flex;gap:2rem;align-items:center}nav a{color:var(--navy);text-decora
 .steps{display:grid;grid-template-columns:repeat(5,1fr);list-style:none;counter-reset:s}
 .steps li{counter-increment:s;border-top:2px solid var(--teal);padding:1rem 1rem 0 0;font-weight:600}.steps li:before{content:counter(s);display:block;font:700 2rem 'Source Serif 4',serif;color:var(--teal)}
 .cities{display:flex;flex-wrap:wrap;gap:.5rem 2.5rem;font:600 clamp(1.5rem,3vw,2.6rem) 'Source Serif 4',serif}
-.slot{border:1px dashed #9aa8b8;padding:2rem;text-align:center;color:var(--grey);background:#fff}
 details{border-bottom:1px solid var(--line);padding:1.1rem 0}summary{font-weight:600;cursor:pointer;font-size:1.15rem}details p{margin-top:.6rem}
 .doc h2{font-size:1.4rem;margin-top:2rem}.doc{max-width:none;columns:2 480px;column-gap:5rem}.doc div{break-inside:avoid}
 label{display:block;font-weight:600;margin-bottom:1rem}input,select,textarea{display:block;width:100%;padding:.75rem;border:1px solid var(--line);border-radius:4px;font:inherit;background:#fff;margin-top:.3rem}
